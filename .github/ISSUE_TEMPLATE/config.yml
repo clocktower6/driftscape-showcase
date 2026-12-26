@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Launch Driftscape Live
-    url: https://driftscape.music
+    url: https://driftscape.music/
     about: Open the live Driftscape generative musical instrument in your browser.
+  - name: Clock Tower 6
+    url: https://clocktower6.com/
+    about: Visit Clock Tower 6, the developer of Driftscape.
   - name: View Roadmap
     url: https://github.com/clocktower6/driftscape-showcase/blob/main/ROADMAP.md
     about: Check completed features, items currently in development, and planned directions before opening a request.

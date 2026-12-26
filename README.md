@@ -2,11 +2,11 @@
 
 **Music in perpetual motion.**
 
-A browser-based generative musical instrument that composes, arranges, and synthesizes original, continuously evolving ambient and electronic music directly in the browser—designed to feel like sitting down in front of a tactile hardware synthesizer, switching it on, and immediately shaping sound.
+Developed by **[Clock Tower 6](https://clocktower6.com/)**, Driftscape is a browser-based generative musical instrument that composes, arranges, and synthesizes original, continuously evolving ambient and electronic music directly in the browser—designed to feel like sitting down in front of a tactile hardware synthesizer, switching it on, and immediately shaping sound.
 
-**[Launch Driftscape Live → https://driftscape.music](https://driftscape.music)**
+**[Launch Driftscape Live → https://driftscape.music/](https://driftscape.music/)** · **[Clock Tower 6 → https://clocktower6.com/](https://clocktower6.com/)**
 
-> **Product Showcase Notice:** This repository is a public-facing product showcase, high-level architecture overview, roadmap, and issue tracker for **Driftscape** (`v0.3 — Interchangeable Faceplates`). **Application source code is proprietary to `clocktower6` and is not included in this repository.** See [COPYRIGHT.md](./COPYRIGHT.md) for ownership terms.
+> **Product Showcase Notice:** This repository is a public-facing product showcase, high-level architecture overview, roadmap, and issue tracker for **Driftscape** (`v0.3 — Interchangeable Faceplates`). **Application source code is proprietary to Clock Tower 6 and is not included in this repository.** See [COPYRIGHT.md](./COPYRIGHT.md) for ownership terms.
 
 ![Driftscape on desktop using the default Graphite faceplate](assets/screenshots/hero-graphite-desktop.png)
 
@@ -65,7 +65,7 @@ Switch visual themes instantaneously from the top-right **Faceplate Switcher** w
 
 - **Interface:** React 19, TypeScript, Vite, Tailwind CSS, declarative CSS design-token theming, custom accessible SVG rotary controls, and Lucide icons.
 - **Audio & Visualization:** Native Web Audio API (`AudioContext` & `OfflineAudioContext`) and frame-rate bounded HTML5 Canvas rendering with reduced-motion support.
-- **Delivery:** Static edge deployment on Vercel at [https://driftscape.music](https://driftscape.music).
+- **Delivery:** Static edge deployment on Vercel at [https://driftscape.music/](https://driftscape.music/) by [Clock Tower 6](https://clocktower6.com/).
 
 For a high-level look at how these layers work together, see [ARCHITECTURE.md](./ARCHITECTURE.md).
 
@@ -85,6 +85,6 @@ For a high-level look at how these layers work together, see [ARCHITECTURE.md](.
 
 ## Copyright & Ownership
 
-**Copyright © 2026 clocktower6. All rights reserved.**
+**Copyright © 2026 Clock Tower 6 ([https://clocktower6.com/](https://clocktower6.com/)). All rights reserved.**
 
 This repository is a showcase only and contains no Driftscape application source code. No open-source license is granted. See [COPYRIGHT.md](./COPYRIGHT.md) for full terms.

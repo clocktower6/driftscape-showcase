@@ -79,4 +79,4 @@ All 63 production instruments in `v0.3` are synthesized directly in the browser 
 
 ---
 
-*Copyright © 2026 clocktower6. All rights reserved. See [COPYRIGHT.md](./COPYRIGHT.md).*
+*Copyright © 2026 Clock Tower 6 ([https://clocktower6.com/](https://clocktower6.com/)). All rights reserved. See [COPYRIGHT.md](./COPYRIGHT.md).*

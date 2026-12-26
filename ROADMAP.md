@@ -44,4 +44,4 @@ The following directions are documented for future evaluation after `v0.4` liste
 
 Have a musical idea, faceplate suggestion, or workflow request? Open a [Feature Request](../../issues/new?template=feature_request.yml) to share feedback.
 
-*Copyright © 2026 clocktower6. All rights reserved. See [COPYRIGHT.md](./COPYRIGHT.md).*
+*Copyright © 2026 Clock Tower 6 ([https://clocktower6.com/](https://clocktower6.com/)). All rights reserved. See [COPYRIGHT.md](./COPYRIGHT.md).*
