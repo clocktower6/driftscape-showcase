@@ -1,0 +1,80 @@
+name: Bug Report
+description: Report an audio, playback, visual, or interface issue in Driftscape.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Driftscape**! Please share as much detail as you can so we can reproduce and investigate the issue.
+        Note: This repository is a public showcase and issue tracker; application source code is maintained privately.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (e.g., audio glitch, control not responding, visual clipping, preset save problem).
+      placeholder: "When switching from Stellar Nursery to Rainy Café while playing..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps to reproduce the issue on https://driftscape.music.
+      value: |
+        1. Open https://driftscape.music
+        2. Select environment '...'
+        3. Press Power / adjust '...'
+        4. Observe '...'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Audio playback / transitions
+        - Instrument sound quality / mixing
+        - Harmony, key, scale, or BPM
+        - Expression knobs or Perform pads
+        - Mixer or channel detail drawer
+        - Faceplate / visual display
+        - Custom environment save / import / export
+        - Mobile or tablet layout
+        - Accessibility / keyboard navigation
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: environment_context
+    attributes:
+      label: Environment & faceplate used
+      description: Which Driftscape environment and faceplate were active when this occurred?
+      placeholder: "e.g. Rainy Café, Analog Studio faceplate"
+
+  - type: input
+    id: device_browser
+    attributes:
+      label: Device, OS & Browser
+      description: Include browser version, operating system, and audio output (headphones, laptop speakers, Bluetooth, etc.).
+      placeholder: "e.g. macOS 15, Chrome 131, USB-C headphones"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or additional context
+      description: Optional screenshots, console messages, or notes about whether the issue happens consistently.

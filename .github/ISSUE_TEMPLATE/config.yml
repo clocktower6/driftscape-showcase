@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Launch Driftscape Live
+    url: https://driftscape.music
+    about: Open the live Driftscape generative musical instrument in your browser.
+  - name: View Roadmap
+    url: https://github.com/clocktower6/driftscape-showcase/blob/main/ROADMAP.md
+    about: Check completed features, items currently in development, and planned directions before opening a request.

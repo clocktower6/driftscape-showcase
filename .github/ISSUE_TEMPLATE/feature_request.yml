@@ -1,0 +1,49 @@
+name: Feature Request
+description: Suggest a new environment, instrument, faceplate concept, or workflow improvement for Driftscape.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for **Driftscape**? Check [ROADMAP.md](https://github.com/clocktower6/driftscape-showcase/blob/main/ROADMAP.md) first to see what is already live or in development.
+        By submitting feedback here, you acknowledge the terms in [COPYRIGHT.md](https://github.com/clocktower6/driftscape-showcase/blob/main/COPYRIGHT.md).
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - New environment or genre
+        - New synthesized instrument or sound character
+        - Rhythm, groove, or generative behavior
+        - Hardware faceplate or visual theme
+        - Control ergonomics / accessibility
+        - MIDI / external hardware integration
+        - Preset management / sharing
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem_or_goal
+    attributes:
+      label: Musical or usability goal
+      description: What musical experience or workflow would this improve or unlock?
+      placeholder: "I'd love to be able to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed idea
+      description: Describe how you imagine this working in Driftscape while keeping the instrument intuitive and uncluttered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context or references
+      description: Optional musical inspirations, hardware aesthetics, or device context (desktop, tablet, mobile).
